@@ -1,1 +1,3 @@
-Welcome to the java-design-patterns wiki!
+欢迎来到 `Java` 设计模式开发者 `wiki`！
+
+通过导航侧边菜单查找有关特定主题的信息。
